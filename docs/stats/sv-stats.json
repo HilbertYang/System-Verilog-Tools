@@ -2,7 +2,7 @@
   "schema_version": 1,
   "as_of": "2026-11-29",
   "timezone": "America/Los_Angeles",
-  "last_rtl_commit": "614c001854a82875767ca0d7ff635e7c2bd0b917",
+  "last_rtl_commit": "21ddccd4131f87ed1b097dd939e291d9339cf53d",
   "scope": {
     "roots": [
       "IP"
@@ -25,14 +25,14 @@
     "chart_days": 30
   },
   "current": {
-    "files": 46,
-    "code_lines": 2387,
-    "physical_lines": 2754
+    "files": 47,
+    "code_lines": 2444,
+    "physical_lines": 2816
   },
   "history": {
-    "added": 2795,
+    "added": 2857,
     "deleted": 41,
-    "commits": 29,
+    "commits": 30,
     "daily": [
       {
         "date": "2026-04-30",
@@ -193,6 +193,12 @@
       {
         "date": "2026-11-27",
         "added": 63,
+        "deleted": 0,
+        "commits": 1
+      },
+      {
+        "date": "2026-11-29",
+        "added": 62,
         "deleted": 0,
         "commits": 1
       }
@@ -375,9 +381,9 @@
     },
     {
       "date": "2026-11-29",
-      "added": 0,
+      "added": 62,
       "deleted": 0,
-      "commits": 0
+      "commits": 1
     }
   ],
   "files": [
@@ -415,6 +421,11 @@
       "path": "IP/burst_ram_reader/burst_ram_reader.sv",
       "physical_lines": 63,
       "code_lines": 60
+    },
+    {
+      "path": "IP/byte_escape_encoder/byte_escape_encoder.sv",
+      "physical_lines": 62,
+      "code_lines": 57
     },
     {
       "path": "IP/byte_stream_parser/byte_stream_parser.sv",

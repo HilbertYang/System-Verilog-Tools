@@ -9,7 +9,7 @@ interfaces, storage, control logic, clock-domain crossing, and state machines.
 <!-- SV-STATS:START -->
 | RTL implementation files | Current code lines | All-time added / deleted | Last 30 days added / deleted |
 | ---: | ---: | ---: | ---: |
-| 46 | 2,387 | +2,795 / −41 | +1,556 / −0 |
+| 47 | 2,444 | +2,857 / −41 | +1,618 / −0 |
 
 ![Daily RTL practice](docs/stats/sv-activity.svg)
 
