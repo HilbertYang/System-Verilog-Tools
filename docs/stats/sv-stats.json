@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "timezone": "America/Los_Angeles",
   "last_rtl_commit": "34c9dd44738296b6ad4d04e1a3d1d5a2e5cbde8b",
   "scope": {
@@ -218,12 +218,6 @@
   },
   "recent": [
     {
-      "date": "2026-11-27",
-      "added": 63,
-      "deleted": 0,
-      "commits": 1
-    },
-    {
       "date": "2026-11-28",
       "added": 0,
       "deleted": 0,
@@ -393,6 +387,12 @@
     },
     {
       "date": "2026-12-26",
+      "added": 0,
+      "deleted": 0,
+      "commits": 0
+    },
+    {
+      "date": "2026-12-27",
       "added": 0,
       "deleted": 0,
       "commits": 0
